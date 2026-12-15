@@ -14,6 +14,7 @@
 // @description     Automatically pin browser Picture-in-Picture video windows across all Windows 11 virtual desktops (Brave, Helium, and other Chromium browsers)
 // @version         1.0.0
 // @author          Absolute PiP
+// @github          https://github.com/domainmaster909-coder
 // @include         windhawk.exe
 // @include         windhawk-mod.exe
 // @include         windhawk-mod-uiaccess.exe
